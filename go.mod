@@ -3,10 +3,10 @@ module github.com/solidDoWant/registrygate
 go 1.26.11
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.4
+	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/distribution/reference v0.6.0
-	github.com/docker/docker-credential-helpers v0.9.13
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/docker/docker-credential-helpers v0.9.14
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/go-containerregistry v0.22.1
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/opencontainers/go-digest v1.0.0
