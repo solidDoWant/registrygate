@@ -28,8 +28,8 @@ const (
 	proxyClusterIP  = "10.96.0.50" // the address in docs/admin/ci-pods.md
 	clientLabel     = "registrygate-e2e-client"
 
-	dockerCLIImage  = "mirror.gcr.io/library/docker:29.10.0-cli@sha256:34507eb5069d8be82c95dd3b6987d4250fd5fee49b82e2509b7d7a7030740d6d"
-	dockerDindImage = "mirror.gcr.io/library/docker:29.10.0-dind@sha256:4bbc7223f81db790097c6dea42fb93e05b8fead4f0431fbe6ccaba6e8473201c"
+	dockerCLIImage  = "mirror.gcr.io/library/docker:29.10.2-cli@sha256:cc8dfc3346c62e18fef4a763004e6a4a09edbe23c2796b5a531bc416fea27439"
+	dockerDindImage = "mirror.gcr.io/library/docker:29.10.2-dind@sha256:2e5afaf0dca61bfd7da2939d4d446772b9fdcd2f9da0d18a4613d4a454dfb30c"
 )
 
 // env is the cluster the tests share.
